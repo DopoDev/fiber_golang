@@ -1,0 +1,11 @@
+#GET http://localhost:8080/
+
+
+POST http://localhost:8080/api/usuarios
+Content-Type: application/json
+
+{
+    "id": 1,
+    "username": "usuario1",
+    "email": "usuario1@example.com"
+}
